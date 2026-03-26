@@ -1,4 +1,4 @@
-![Banner ColorCraft](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06B6D4,100:F59E0B&text=ColorCraft%20Brasil&fontAlignY=40&desc=Gerador%20de%20paletas%20em%20React%20%2B%20Tailwind&descAlignY=60&fontColor=ffffff)
+![Banner ColorCraft](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06B6D4,100:F59E0B&text=ColorCraft&fontAlignY=40&desc=Gerador%20de%20paletas%20em%20React%20%2B%20Tailwind&descAlignY=60&fontColor=ffffff)
 
 # ColorCraft
 
