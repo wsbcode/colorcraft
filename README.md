@@ -64,23 +64,29 @@ npm run dev
 
 npm run build
 
-## Publicar no GitHub Pages
+## Publicar no GitHub Pages (automático)
+
+Este projeto agora possui deploy automático com GitHub Actions no arquivo .github/workflows/deploy-pages.yml.
 
 1. No repositório do GitHub, abra Settings > Pages.
 
 2. Em Build and deployment, selecione:
 
-- Source: Deploy from a branch
-- Branch: gh-pages
-- Folder: /(root)
+- Source: GitHub Actions
 
-3. Execute o deploy local:
+3. Faça push na branch main.
 
-npm run deploy
+4. Acompanhe o workflow em Actions até finalizar com sucesso.
 
-4. URL esperada do projeto:
+5. URL esperada do projeto:
 
 https://wsbcode.github.io/colorcraft/
+
+## Deploy manual (alternativa)
+
+Se preferir, ainda é possível publicar manualmente com:
+
+npm run deploy
 
 ## Resultado
 
