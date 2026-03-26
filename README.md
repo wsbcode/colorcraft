@@ -64,6 +64,24 @@ npm run dev
 
 npm run build
 
+## Publicar no GitHub Pages
+
+1. No repositório do GitHub, abra Settings > Pages.
+
+2. Em Build and deployment, selecione:
+
+- Source: Deploy from a branch
+- Branch: gh-pages
+- Folder: /(root)
+
+3. Execute o deploy local:
+
+npm run deploy
+
+4. URL esperada do projeto:
+
+https://wsbcode.github.io/colorcraft/
+
 ## Resultado
 
 O projeto entrega uma base funcional para consulta de paletas e reaproveitamento rápido de cores em projetos reais, com foco em simplicidade, clareza visual e produtividade.
