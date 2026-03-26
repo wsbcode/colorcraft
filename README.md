@@ -1,74 +1,69 @@
+![Banner ColorCraft](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06B6D4,100:F59E0B&text=ColorCraft%20Brasil&fontAlignY=40&desc=Gerador%20de%20paletas%20em%20React%20%2B%20Tailwind&descAlignY=60&fontColor=ffffff)
+
 # ColorCraft
 
-Site de paletas de cores desenvolvido com React + Vite (JavaScript) e Tailwind CSS.
+Projeto frontend criado com React, Vite e Tailwind CSS para ajudar na escolha de paletas de cores para interfaces digitais.
 
-A aplicação permite:
+## Sobre o projeto
 
-- Visualizar varias paletas com 3 a 5 cores
-- Copiar codigos HEX individualmente
-- Abrir visualizacao detalhada da paleta
-- Copiar todas as cores da paleta de uma vez
-- Gerar codigo automaticamente em CSS e Tailwind
-- Gerar novas paletas aleatorias
-- Receber feedback visual de copia ("Copiado!")
+O ColorCraft foi desenvolvido como uma ferramenta prática para encontrar e organizar combinações de cores de forma rápida.
 
-## Tecnologias
+Além de exibir paletas visuais, o projeto permite copiar códigos prontos em HEX, CSS e Tailwind, facilitando o uso direto em sites e aplicações.
+
+## O que foi feito
+
+- Interface moderna, clara, responsiva e totalmente em português (Brasil)
+- Grade com várias paletas contendo entre 3 e 5 cores
+- Cópia individual de cada cor no formato HEX
+- Visualização detalhada ao clicar em uma paleta
+- Botão para copiar todas as cores de uma vez
+- Geração automática de código CSS padrão
+- Geração automática de código para Tailwind CSS
+- Botão para criar novas paletas aleatórias
+- Feedback visual de cópia com mensagem Copiado
+- Rodapé com marca WBCODE, e-mail de contato e copyright
+
+## Tecnologias utilizadas
 
 - React
 - Vite
+- JavaScript (sem TypeScript)
 - Tailwind CSS
-- lucide-react (icones)
+- Lucide React (ícones)
 
-## Estrutura do projeto
+## Estrutura principal
 
-```bash
-colorcraft/
-  public/
-    favicon.svg
-  src/
-    componentes/
-      BotaoCopiar.jsx
-      Cor.jsx
-      DetalhesPaleta.jsx
-      Paleta.jsx
-    dados/
-      paletasIniciais.js
-    utilidades/
-      paletas.js
-    App.jsx
-    index.css
-    main.jsx
-  .gitignore
-  eslint.config.js
-  index.html
-  package.json
-  postcss.config.js
-  tailwind.config.js
-  vite.config.js
-```
+- src/componentes: componentes reutilizáveis da interface
+- src/dados: dados iniciais das paletas
+- src/utilidades: funções de geração de paletas e códigos
+- src/App.jsx: estrutura principal da página
 
-## Como rodar
+## Motivação
 
-1. Instale as dependencias:
+Criei este projeto para resolver uma dor pessoal: eu mesmo não tenho tanta criatividade para design em alguns momentos.
 
-```bash
+A ideia foi construir uma ferramenta simples e objetiva para me ajudar a gerar combinações de cores melhores, mais rápido, e ao mesmo tempo praticar desenvolvimento frontend com foco em interface limpa e usabilidade.
+
+## Marca
+
+Projeto assinado por WBCODE.
+
+Contato: wsbcontatos@gmail.com
+
+## Como rodar localmente
+
+1. Instale as dependências:
+
 npm install
-```
 
-2. Rode em ambiente de desenvolvimento:
+2. Rode o projeto em desenvolvimento:
 
-```bash
 npm run dev
-```
 
-3. Gere build de producao:
+3. Gere a versão de produção:
 
-```bash
 npm run build
-```
 
-## Observacoes
+## Resultado
 
-- Projeto totalmente frontend (sem backend).
-- Interface em portugues (Brasil).
-- Tema exclusivamente claro (sem modo escuro).
+O projeto entrega uma base funcional para consulta de paletas e reaproveitamento rápido de cores em projetos reais, com foco em simplicidade, clareza visual e produtividade.
